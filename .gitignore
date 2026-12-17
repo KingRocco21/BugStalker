@@ -1,17 +1,3 @@
 /target
-/examples/target
-/examples/tokio_tcp/*/target
-/examples/tokio_vars/*/target
-/examples/pastebin/upload
-.idea
-/tests/integration/__pycache__
-.direnv/
-.vscode
-
-# output of `nix build`
-result
-
-#misc
-*.bak
-/.vscode
-*.orig
+*.DS_Store
+*.wasm
